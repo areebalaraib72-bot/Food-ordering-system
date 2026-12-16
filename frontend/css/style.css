@@ -1,0 +1,130 @@
+
+/* Website ka basic style */
+body {
+    font-family: Arial, sans-serif; /* Text ka font */
+    background-color: #ffffff; /* Background color */
+    color: #333333; /* Text color */
+    margin: 0; /* Default margin remove */
+    padding: 0; /* Default padding remove */
+}
+
+/* Navbar ka style */
+.navbar {
+    padding: 15px 0; /* Navbar ki spacing */
+}
+
+/* Navbar brand ka style */
+.navbar-brand {
+    font-size: 24px; /* Brand text size */
+    color: #ffffff; /* Brand text color */
+}
+
+/* Navbar links ka style */
+.navbar .nav-link {
+    font-size: 16px; /* Link text size */
+    margin-left: 12px; /* Links ke darmiyan gap */
+}
+
+/* Navbar hover effect */
+.navbar .nav-link:hover {
+    color: #ff6b6b; /* Hover par text color */
+}
+
+/* Hero section ka style */
+section.bg-light {
+    background-color: #fff4ed !important; /* Light warm background */
+}
+
+/* Main heading ka style */
+h1, h2, h3 {
+    color: #292929; /* Heading color */
+}
+
+/* Hero paragraph ka style */
+.lead {
+    color: #555555; /* Paragraph color */
+}
+
+/* Buttons ka style */
+.btn-danger {
+    background-color: #e63946; /* Button background */
+    border-color: #e63946; /* Button border */
+    padding: 10px 24px; /* Button spacing */
+}
+
+/* Button hover effect */
+.btn-danger:hover {
+    background-color: #c92a36; /* Hover background */
+    border-color: #c92a36; /* Hover border */
+}
+
+/* Food cards ka style */
+.card {
+    border: none; /* Card border remove */
+    border-radius: 12px; /* Card corners round */
+    overflow: hidden; /* Image corners card ke andar */
+    transition: transform 0.3s ease; /* Smooth hover effect */
+}
+
+/* Food cards hover effect */
+.card:hover {
+    transform: translateY(-5px); /* Card halka upar move */
+}
+
+/* Food card images */
+.card-img-top {
+    width: 100%; /* Full card width */
+    height: 230px; /* Image height */
+    object-fit: cover; /* Image properly fit */
+}
+
+/* Card heading */
+.card-title {
+    font-weight: bold; /* Heading bold */
+}
+
+/* Card description */
+.card-text {
+    color: #666666; /* Description color */
+}
+
+/* About page image */
+section img {
+    max-width: 100%; /* Image responsive */
+}
+
+/* Contact card */
+section .card-body {
+    line-height: 1.8; /* Text line spacing */
+}
+
+/* Footer style */
+footer {
+    background-color: #212529; /* Footer background */
+    color: #ffffff; /* Footer text */
+    margin-top: 20px; /* Footer ke upar gap */
+}
+
+/* Footer paragraphs */
+footer p {
+    font-size: 14px; /* Footer text size */
+}
+
+/* Mobile screen ke liye design */
+@media (max-width: 768px) {
+
+    /* Hero heading mobile par */
+    h1 {
+        font-size: 32px; /* Heading size chhota */
+    }
+
+    /* Food images mobile par */
+    .card-img-top {
+        height: 200px; /* Image height adjust */
+    }
+
+    /* Navbar links mobile par */
+    .navbar .nav-link {
+        margin-left: 0; /* Extra margin remove */
+    }
+}

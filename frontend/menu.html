@@ -1,0 +1,206 @@
+<!DOCTYPE html> <!-- HTML5 document -->
+<html lang="en"> <!-- HTML page start -->
+
+<head> <!-- Head section start -->
+    <meta charset="UTF-8"> <!-- Character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive design -->
+    <title>Our Menu - Food Ordering</title> <!-- Page title -->
+
+    <!-- Bootstrap CSS connect karna -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS connect karna -->
+    <link rel="stylesheet" href="css/style.css">
+</head> <!-- Head section end -->
+
+<body> <!-- Body start -->
+
+    <!-- Navbar start -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Website name -->
+            <a class="navbar-brand fw-bold" href="index.html">Food Ordering</a>
+
+            <!-- Mobile menu button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation links -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav> <!-- Navbar end -->
+
+
+    <!-- Menu heading start -->
+    <section class="bg-light py-5 text-center">
+        <div class="container">
+            <h1 class="fw-bold">Our Food Menu</h1>
+            <p class="lead">Choose your favorite food and enjoy!</p>
+        </div>
+    </section> <!-- Menu heading end -->
+
+
+    <!-- Food items start -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Burger card -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Zinger Burger">
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Zinger Burger</h5>
+                            <p class="card-text">Crispy and delicious chicken burger.</p>
+                            <h5 class="food-price">500</h5>
+
+                            <!-- Quantity input -->
+                            <input type="number" class="form-control mb-2 quantity" value="1" min="1">
+
+                            <!-- Add to cart button -->
+                            <button class="btn btn-danger add-to-cart" data-name="Zinger Burger" data-price="500">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Pizza card -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" class="card-img-top" alt="Pizza">
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Pizza</h5>
+                            <p class="card-text">Fresh and cheesy delicious pizza.</p>
+                            <h5 class="food-price">1200</h5>
+
+                            <!-- Quantity input -->
+                            <input type="number" class="form-control mb-2 quantity" value="1" min="1">
+
+                            <!-- Add to cart button -->
+                            <button class="btn btn-danger add-to-cart" data-name="Pizza" data-price="1200">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Pasta card -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" class="card-img-top" alt="Pasta">
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Pasta</h5>
+                            <p class="card-text">Creamy and tasty pasta.</p>
+                            <h5 class="food-price">700</h5>
+
+                            <!-- Quantity input -->
+                            <input type="number" class="form-control mb-2 quantity" value="1" min="1">
+
+                            <!-- Add to cart button -->
+                            <button class="btn btn-danger add-to-cart" data-name="Pasta" data-price="700">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section> <!-- Food items end -->
+
+
+    <!-- Shopping cart start -->
+    <section class="container py-5">
+
+        <h2 class="text-center mb-4">Your Shopping Cart</h2>
+
+        <!-- Cart table -->
+        <div class="table-responsive">
+            <table class="table table-bordered text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Food Name</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <!-- Cart items JavaScript se yahan show honge -->
+                <tbody id="cartItems"></tbody>
+            </table>
+        </div>
+
+        <!-- Total bill -->
+        <h4 class="text-end">Total Bill: Rs. <span id="totalBill">0</span></h4>
+
+    </section> <!-- Shopping cart end -->
+
+
+    <!-- Customer details start -->
+    <section class="container pb-5">
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+
+                <h3 class="mb-4 text-center">Customer Details</h3>
+
+                <!-- Customer order form -->
+                <form id="orderForm">
+
+                    <!-- Customer name -->
+                    <div class="mb-3">
+                        <label for="customerName" class="form-label">Customer Name</label>
+                        <input type="text" id="customerName" class="form-control" required>
+                    </div>
+
+                    <!-- Customer phone -->
+                    <div class="mb-3">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" required>
+                    </div>
+
+                    <!-- Customer address -->
+                    <div class="mb-3">
+                        <label for="address" class="form-label">Delivery Address</label>
+                        <textarea id="address" class="form-control" rows="3" required></textarea>
+                    </div>
+
+                    <!-- Place order button -->
+                    <button type="submit" class="btn btn-success w-100">Place Order</button>
+                    <p id="orderMessage" class="mt-3"></p>
+
+                </form>
+
+            </div>
+        </div>
+    </section> <!-- Customer details end -->
+
+
+    <!-- Footer start -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1">Food Ordering System</p>
+            <p class="mb-0">&copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer> <!-- Footer end -->
+
+
+    <!-- Bootstrap JavaScript connect karna -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Apni JavaScript file connect karna -->
+    <script src="js/script.js"></script>
+
+</body> <!-- Body end -->
+</html> <!-- HTML document end -->

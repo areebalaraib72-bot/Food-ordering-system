@@ -1,0 +1,149 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Food Ordering System</title> 
+
+    <!-- Bootstrap CSS connect karna -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="css/style.css">
+</head> 
+
+<body> <!-- Body section start -->
+
+    <!-- Navbar start -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Website name -->
+            <a class="navbar-brand fw-bold" href="index.html">Food Ordering</a>
+
+            <!-- Mobile menu button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Home link -->
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <!-- Menu link -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+
+                    <!-- About link -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <!-- Contact link -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </div> <!-- Navbar links end -->
+
+        </div> <!-- Container end -->
+    </nav> <!-- Navbar end -->
+
+
+    <!-- Hero section start -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Hero text -->
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-4 fw-bold">Delicious Food at Your Doorstep!</h1>
+                    <p class="lead mt-3">Enjoy fresh, tasty and delicious food delivered directly to your home.</p>
+                    <a href="menu.html" class="btn btn-danger btn-lg mt-3">Order Now</a>
+                </div>
+
+                <!-- Hero image -->
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" class="img-fluid rounded shadow" alt="Delicious burger">
+                </div>
+
+            </div>
+        </div>
+    </section> <!-- Hero section end -->
+
+
+    <!-- Food highlights section start -->
+    <section class="py-5">
+        <div class="container">
+
+            <!-- Section heading -->
+            <h2 class="text-center fw-bold mb-4">Our Special Foods</h2>
+
+            <div class="row g-4">
+
+                <!-- Food card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Burger">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Zinger Burger</h5>
+                            <p class="card-text">Crispy and delicious burger made with fresh ingredients.</p>
+                            <a href="menu.html" class="btn btn-danger">View Menu</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" class="card-img-top" alt="Pizza">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Delicious Pizza</h5>
+                            <p class="card-text">Fresh pizza topped with cheese and tasty ingredients.</p>
+                            <a href="menu.html" class="btn btn-danger">View Menu</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" class="card-img-top" alt="Pasta">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Tasty Pasta</h5>
+                            <p class="card-text">Enjoy creamy and flavorful pasta prepared with care.</p>
+                            <a href="menu.html" class="btn btn-danger">View Menu</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div> <!-- Food cards row end -->
+        </div> <!-- Container end -->
+    </section> <!-- Food highlights section end -->
+
+
+    <!-- Footer start -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1">Food Ordering System</p>
+            <p class="mb-0">&copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer> <!-- Footer end -->
+
+
+    <!-- Bootstrap JavaScript connect karna -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript file connect karna -->
+    <script src="js/script.js"></script>
+
+</body> <!-- Body section end -->
+</html> <!-- HTML document end -->
